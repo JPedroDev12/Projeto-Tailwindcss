@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+    --font-workSans: "Work Sans", sans-serif;
+    --font-Cardo: "Cardo", serif;
+}
